@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "fatools"
+version = "0.1.0"
+description = "Persian (Farsi) utilities for Python: Jalali calendar conversion, Persian digits and number words, and Iranian validators (national code, mobile, bank card)."
+readme = "README.md"
+requires-python = ">=3.8"
+license = { text = "MIT" }
+authors = [
+    { name = "Hell Developer" },
+]
+keywords = ["persian", "farsi", "jalali", "iran", "calendar", "validation"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Topic :: Utilities",
+]
+
+[project.urls]
+Homepage = "https://github.com/hell-developer/fatools"
+
+[tool.setuptools.packages.find]
+include = ["fatools*"]
